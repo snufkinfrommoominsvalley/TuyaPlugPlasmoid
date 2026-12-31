@@ -1,5 +1,7 @@
 # TuyaPlugPlasmoid
 
+[github.com/snufkinfrommoominsvalley/TuyaPlugPlasmoid](https://github.com/snufkinfrommoominsvalley/TuyaPlugPlasmoid)
+
 Widget **Plazmy 6** pokazujący na pulpicie stan gniazdka **Tuya T34-Smart Plug+**:
 moc chwilową, napięcie, prąd, licznik energii i wykres zużycia.
 
@@ -42,6 +44,8 @@ plasmoid (QML)  ──HTTP──>  tuyaplugd (Python, 127.0.0.1:8787)  ──Tuy
 ## Instalacja
 
 ```bash
+git clone https://github.com/snufkinfrommoominsvalley/TuyaPlugPlasmoid.git
+cd TuyaPlugPlasmoid
 ./install.sh
 ```
 
