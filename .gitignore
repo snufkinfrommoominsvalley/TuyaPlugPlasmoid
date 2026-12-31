@@ -1,0 +1,10 @@
+# Cache QML
+*.qmlc
+*.jsc
+
+# Sekrety / lokalna konfiguracja
+config.json
+api-key
+
+# Systemowe
+.DS_Store

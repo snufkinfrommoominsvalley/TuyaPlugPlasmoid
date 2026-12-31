@@ -1,0 +1,20 @@
+{
+    "KPackageStructure": "Plasma/Applet",
+    "KPlugin": {
+        "Name": "Tuya Plug",
+        "Id": "org.pjoter.tuyaplug",
+        "Description": "Gniazdko Tuya: moc, napięcie, prąd, licznik energii i wykres zużycia",
+        "Category": "Utilities",
+        "Icon": "utilities-energy-monitor",
+        "Authors": [
+            {
+                "Name": "Pjoter"
+            }
+        ],
+        "Version": "1.0",
+        "License": "MIT"
+    },
+    "X-Plasma-API-Minimum-Version": "6.0",
+    "X-Plasma-API": "declarativeappletscript",
+    "X-Plasma-MainScript": "ui/main.qml"
+}
